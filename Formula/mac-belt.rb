@@ -1,10 +1,10 @@
 # Mac Belt: small Mac tools in one menu bar icon. Free and open source.
 # Builds from source on your Mac (no prebuilt binaries), so Gatekeeper never blocks it.
 class MacBelt < Formula
-  desc "Menu bar utility belt: awake, clipboard, mic mute, drop shelf, text grab"
+  desc "Menu bar utility belt: keep awake, clipboard, mic mute, text grab and more"
   homepage "https://github.com/Animesh0764/mac-belt"
-  url "https://github.com/Animesh0764/mac-belt/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "11b1354b353a8e730fcd020d6625235e911a63ba462f409c4d6d56caec33bae7"
+  url "https://github.com/Animesh0764/mac-belt/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "b461a6e5c9cf3db6f30c3d62a08d840eb1a28ce0e30a6b4ce2b22f19358089ac"
   license "MIT"
   head "https://github.com/Animesh0764/mac-belt.git", branch: "main"
 
