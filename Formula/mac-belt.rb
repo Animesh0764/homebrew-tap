@@ -3,8 +3,8 @@
 class MacBelt < Formula
   desc "Menu bar utility belt: keep awake, clipboard, mic mute, text grab and more"
   homepage "https://github.com/Animesh0764/mac-belt"
-  url "https://github.com/Animesh0764/mac-belt/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b461a6e5c9cf3db6f30c3d62a08d840eb1a28ce0e30a6b4ce2b22f19358089ac"
+  url "https://github.com/Animesh0764/mac-belt/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "c54308dae27517fdc30b299f44baa9c91eeee2b6a29334f05b9103855b18e678"
   license "MIT"
   head "https://github.com/Animesh0764/mac-belt.git", branch: "main"
 
